@@ -1,0 +1,96 @@
+/* JavaFX CSS - Leave this comment until you have at least create one rule which uses -fx-Property*/
+/* application.css */
+
+
+.root {
+    -fx-background-color: linear-gradient(to bottom, #e0f7fa, #ffffff); /* Bleu clair vers blanc */
+    -fx-padding: 30px;
+}
+.label {
+    -fx-font-family: "Times New Roman";
+    -fx-font-size: 28px;
+    -fx-text-fill: #00796b; 
+    -fx-font-weight: bold;
+}
+.grid-pane .label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #004d40;
+}
+
+
+.text-field {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #b2dfdb;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 6 10 6 10;
+    -fx-font-size: 14px;
+}
+
+
+.button {
+    -fx-background-color: #0097a7;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5;
+    -fx-border-radius: 5;
+    -fx-cursor: hand;
+    -fx-padding: 10 20;
+}
+
+.button:hover {
+    -fx-background-color: #00796b;
+}
+.root {
+    -fx-font-family: 'Arial';
+}
+.top-bar {
+    -fx-padding: 10 15 10 15;
+}
+
+.user-label {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.menu-container {
+    
+    -fx-padding: 20 15 20 15;
+    -fx-spacing: 15;
+    -fx-min-width: 180px;
+}
+
+.menu-button {
+    -fx-font-size: 14px;
+    -fx-min-width: 200px;
+    -fx-min-height: 30px;
+    -fx-background-color: transparent;
+    -fx-border-radius: 4px;
+    -fx-text-fill: #333;
+    -fx-alignment: CENTER_LEFT;
+}
+
+.menu-button:hover {
+    -fx-background-color: #e0e0e0;
+}
+
+.menu-separator {
+    -fx-padding: 10 0 10 0;
+}
+.logout-button {
+    -fx-font-size: 14px;
+    -fx-min-width: 200px;
+    -fx-min-height: 30px;
+    -fx-text-fill: #c00;
+    -fx-background-color: transparent;
+    -fx-alignment: CENTER_LEFT;
+}
+
+.logout-button:hover {
+    -fx-background-color: #ffdddd;
+}
+
+.content-pane {
+    -fx-border-color: lightblue;
+    -fx-border-width: 1px;
+}

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane fx:id="rootPane"
+            xmlns="http://javafx.com/javafx/8"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.menuController"
+            stylesheets="@/application/application.css"
+            prefWidth="1000" prefHeight="800"
+            minWidth="1000" minHeight="800"
+            maxWidth="1000" maxHeight="800"
+            >
+    <left>
+        <VBox alignment="CENTER" spacing="15" styleClass="menu-container">
+        		<HBox alignment="CENTER_LEFT" styleClass="top-bar">
+        		</HBox>
+            <Button text="Patients" onAction="#toPatients" styleClass="menu-button"/>
+            <Button text="RDV" onAction="#toRendezVous" styleClass="menu-button"/>
+            <Button text="Ordonnances" onAction="#toOrdonnances" styleClass="menu-button"/>
+            <Separator styleClass="menu-separator"/>
+            <Button text="Deconnexion" onAction="#toLogout" styleClass="logout-button"/>
+        </VBox>
+    </left>
+    <center>
+        <AnchorPane fx:id="contentPane" styleClass="content-pane"/>
+    </center>
+
+</BorderPane>

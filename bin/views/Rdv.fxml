@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.geometry.Insets?>
+<VBox xmlns="http://javafx.com/javafx/8"
+      xmlns:fx="http://javafx.com/fxml"
+      alignment="CENTER"
+      spacing="20"
+      fx:controller="controller.RdvController"
+      stylesheets="@/application/application.css">
+      <padding>
+        		<Insets top="20" right="20" bottom="20" left="20"/>
+    		</padding>
+    <Label text="Gestion de Rdv" />
+    <GridPane hgap="10" vgap="20">
+        <Label text="Identifiant d'un patient:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <TextField fx:id="IdPatientField" GridPane.rowIndex="0" GridPane.columnIndex="1" prefWidth="300" />
+        <Label text="nom des patients:" GridPane.rowIndex="1" GridPane.columnIndex="0" />
+        <TextField fx:id="nomField" GridPane.rowIndex="1" GridPane.columnIndex="1" prefWidth="300" />
+        <Label text="Identifiant d'un rdv:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <TextField fx:id="IdField" GridPane.rowIndex="2" GridPane.columnIndex="1" prefWidth="300" />
+        <Label text="Date:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+        <TextField fx:id="dateField" GridPane.rowIndex="3" GridPane.columnIndex="1" prefWidth="300" />
+        <Label text="Heure:" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+        <TextField fx:id="heureField" GridPane.rowIndex="4" GridPane.columnIndex="1" prefWidth="300" />
+    </GridPane>
+    <HBox spacing="40" alignment="CENTER">
+        <Button text="Ajouter" onAction="#ajouterRdv" minWidth="100"/>
+        <Button text="Supprimer" onAction="#SupprimerRdv" minWidth="100"/>
+        <Button text="Lister les RDV d'un Patient" onAction="#ListRdv" minWidth="180"/>
+    </HBox>
+</VBox>

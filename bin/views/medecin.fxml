@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.geometry.Insets?>
+<VBox xmlns="http://javafx.com/javafx/8"
+      xmlns:fx="http://javafx.com/fxml"
+      alignment="CENTER"
+      spacing="20"
+      fx:controller="controller.medecinController"
+      stylesheets="@/application/application.css">
+      <padding>
+        		<Insets top="20" right="20" bottom="20" left="20"/>
+    		</padding>
+
+    <Label text="Inscription de médecin">
+        <font>
+            <Font name="Times New Roman" size="28"/>
+        </font>
+    </Label>
+
+    <GridPane hgap="10" vgap="20">
+        <Label text="Nom :" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <TextField fx:id="nomField" GridPane.rowIndex="0" GridPane.columnIndex="1" prefWidth="300" />
+
+        <Label text="Prénom:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <TextField fx:id="prenomField" GridPane.rowIndex="1" GridPane.columnIndex="1" prefWidth="300" />
+
+        <Label text="Identifiant médecin:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <TextField fx:id="idField" GridPane.rowIndex="2" GridPane.columnIndex="1" prefWidth="300" />
+
+        <Label text="Téléphone:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+        <TextField fx:id="telephoneField" GridPane.rowIndex="3" GridPane.columnIndex="1" prefWidth="300" />
+
+        <Label text="Spécialité:" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+        <TextField fx:id="specialiteField" GridPane.rowIndex="4" GridPane.columnIndex="1" prefWidth="300" />
+    </GridPane>
+
+    <HBox spacing="40" alignment="CENTER">
+        <Button text="S'incrire" onAction="#ajouterMedecin" minWidth="100"/>
+        <Button text="Quiiter" onAction="#Quitter" minWidth="100"/>
+    </HBox>
+</VBox>

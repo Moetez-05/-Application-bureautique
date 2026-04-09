@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.geometry.Pos?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.geometry.Insets?>
+<VBox xmlns="http://javafx.com/javafx/8"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="controller.LoginController"
+      alignment="CENTER"
+      spacing="20"
+      stylesheets="@/application/application.css"
+      prefWidth="800" prefHeight="600"
+      minWidth="800" minHeight="600"
+      maxWidth="800" maxHeight="600"
+      >
+       <padding>
+        		<Insets top="20" right="20" bottom="20" left="20"/>
+    		</padding>
+    <Label text="MediCareManager">
+        <font>
+            <Font name="Times New Roman" size="28"/>
+        </font>
+    </Label>
+    <GridPane hgap="10" vgap="20">
+        <Label text="Nom Medecin :" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <TextField fx:id="nomField" GridPane.rowIndex="0" GridPane.columnIndex="1" prefWidth="300" />
+
+        <Label text="identifiant d'un medecin :" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <TextField fx:id="idField" GridPane.rowIndex="1" GridPane.columnIndex="1" prefWidth="300" />
+    </GridPane>
+    <HBox spacing="40" alignment="CENTER">
+        <Button text="Login" onAction="#LoginUtili" minWidth="100"/>
+        <Button text="S'inscrire" onAction="#inscriptionMedecin" minWidth="100"/>
+        <Button text="Quitter" onAction="#QuitterUtilisatuer" minWidth="100"/>
+        
+    </HBox>
+</VBox>
